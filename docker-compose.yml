@@ -1,0 +1,15 @@
+services:
+  westauto-academy:
+    build: .
+    container_name: westauto-academy
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:4173:4173"
+    environment:
+      ADMIN_PASSWORD: "CHANGE_ME_PASSWORD"
+      PORT: "4173"
+      CONTENT_DIR: "/app/westauto-gitbook"
+    volumes:
+      - ./westauto-gitbook:/app/westauto-gitbook
+      - ./westauto-academy-data:/app/westauto-academy-app/data
+

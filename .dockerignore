@@ -1,0 +1,11 @@
+.git
+.DS_Store
+node_modules
+**/node_modules
+westauto-academy-data
+*.zip
+*.log
+outputs
+rendered_contract_review
+textutil_contract_review
+
